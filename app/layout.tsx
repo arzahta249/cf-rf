@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Selamat Datang di Museum — Untuk Harum Refa Rakhmawati",
+  title: "Selamat Datang di Museum",
   description:
-    "Sebuah galeri kecil berisi sepuluh kenangan. Berjalanlah perlahan, buka setiap kenangannya, dan temukan sesuatu di ujung lorong.",
+    "Galeri Pameran & Arsip Foto Digital. Jelajahi setiap ruang dan koleksi lukisan di dalam museum.",
   openGraph: {
     title: "Selamat Datang di Museum",
     description:
-      "Sebuah galeri kecil berisi sepuluh kenangan untuk Harum Refa Rakhmawati.",
+      "Galeri Pameran & Arsip Foto Digital. Jelajahi setiap ruang dan koleksi di dalam museum.",
     type: "website",
     locale: "id_ID",
   },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Selamat Datang di Museum",
     description:
-      "Sebuah galeri kecil berisi sepuluh kenangan untuk Harum Refa Rakhmawati.",
+      "Galeri Pameran & Arsip Foto Digital. Jelajahi setiap ruang dan koleksi di dalam museum.",
   },
 };
 
