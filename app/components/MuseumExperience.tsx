@@ -137,7 +137,7 @@ export default function MuseumExperience() {
               <div className="inline-flex w-fit items-center gap-1.5 rounded-full border border-[#d9b36a]/40 bg-black/50 px-2.5 py-0.5 sm:px-3 sm:py-1 text-[10px] sm:text-[11px] tracking-wider text-[#f3dca0] backdrop-blur-md">
                 <span>✦</span>
                 <span>
-                  Kenangan: {visited.length} / {frames.length}
+                  Koleksi: {visited.length} / {frames.length}
                 </span>
               </div>
             </div>
@@ -227,7 +227,7 @@ export default function MuseumExperience() {
                 geser layar untuk melihat · ketuk bingkai untuk baca
               </span>
               <div className="mt-1 text-[#e9c97f]">
-                Berjalan lurus sampai ujung ruangan ♡ (ketuk untuk tutup)
+                Berjalan lurus sampai ujung ruangan (ketuk untuk tutup)
               </div>
             </button>
           )}
@@ -255,8 +255,8 @@ export default function MuseumExperience() {
             </h1>
             <div className="mx-auto my-5 h-px w-36 bg-gradient-to-r from-transparent via-[#d9b36a] to-transparent" />
             <p className="font-serif-quote text-[18px] leading-relaxed text-[#f6e8d8] sm:text-[21px]">
-              Berjalanlah perlahan menyusuri galeri ini, buka setiap kenangannya, dan temukan
-              sesuatu di ujung lorong.
+              Berjalanlah perlahan menyusuri galeri pameran ini, buka setiap arsip fotonya,
+              dan telusuri hingga ujung lorong.
             </p>
             <button
               type="button"
@@ -304,7 +304,7 @@ export default function MuseumExperience() {
               <div className="mt-3 flex items-center gap-2 font-display text-[10px] tracking-[0.28em] text-[#7c5624]">
                 <span>✦</span>
                 <span>
-                  ARSIP KENANGAN {activeFrame + 1} DARI {frames.length}
+                  KOLEKSI GALERI {activeFrame + 1} DARI {frames.length}
                 </span>
                 <span>✦</span>
               </div>

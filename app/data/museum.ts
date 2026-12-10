@@ -3,7 +3,7 @@
 // Video apresiasi: taruh di /public/video/apresiasi.mp4
 
 export const config = {
-  museumTitle: "Museum Kenangan",
+  museumTitle: "Museum Galeri",
   herName: "Harum Refa Rakhmawati",
   myName: "Aku",
   // Bulan ajakan main

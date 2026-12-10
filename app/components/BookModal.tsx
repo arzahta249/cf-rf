@@ -187,7 +187,7 @@ export default function BookModal({
                 {coverTitle}
               </h3>
               <div className="mt-4 sm:mt-5 flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full border border-[#d9b36a]/75 bg-[#d9b36a]/15 text-lg sm:text-xl text-[#f3d98f] shadow-inner">
-                ♡
+                ❖
               </div>
             </div>
           </div>
