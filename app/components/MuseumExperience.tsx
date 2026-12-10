@@ -238,6 +238,15 @@ export default function MuseumExperience() {
       {!entered && (
         <div className="absolute inset-0 z-30 flex items-center justify-center bg-gradient-to-b from-[#120306]/55 via-[#180408]/35 to-[#100205]/70 p-5 text-center backdrop-blur-[1.5px]">
           <div className="panel-in max-w-xl rounded-3xl border border-[#d9b36a]/35 bg-[#1b0509]/55 px-6 py-8 sm:px-10 sm:py-10 shadow-[0_24px_70px_rgba(0,0,0,0.65)] backdrop-blur-md">
+            <div className="mx-auto mb-3 h-16 w-16 sm:h-20 sm:w-20 overflow-hidden rounded-full border border-[#d9b36a]/60 shadow-[0_6px_22px_rgba(217,179,106,0.3)]">
+              <Image
+                src="/logo.png"
+                alt="Logo Museum Kenangan"
+                width={80}
+                height={80}
+                className="h-full w-full object-cover"
+              />
+            </div>
             <p className="font-display text-[11px] sm:text-xs tracking-[0.42em] text-[#e9c97f]">
               SELAMAT DATANG DI
             </p>
