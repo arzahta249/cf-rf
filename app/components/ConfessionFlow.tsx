@@ -568,8 +568,8 @@ export default function ConfessionFlow({ onExit }: { onExit: () => void }) {
         <BookModal
           pageKey={stage}
           showCloseButton={false}
-          rightPage={
-            <div className="mx-auto max-w-md space-y-4 text-center">
+          leftPage={
+            <div className="space-y-4">
               <InkTitle sub="TERIMA KASIH">Itu Sudah Berarti</InkTitle>
               <InkText>
                 {origin === "time"
@@ -578,6 +578,22 @@ export default function ConfessionFlow({ onExit }: { onExit: () => void }) {
                     } dengan sabar, tanpa memaksa.`
                   : "Terima kasih sudah jujur. Mengetahui ada sedikit rasa itu cukup berarti bagiku. Aku tetap menghargai keputusanmu dan tidak akan memaksa, kita biarkan semuanya berjalan apa adanya."}
               </InkText>
+              <InkText>
+                Sebelum menutup buku ini, ada satu video apresiasi yang memang khusus
+                kusiapkan untukmu. Tontonlah ya ♡
+              </InkText>
+            </div>
+          }
+          rightPage={
+            <div className="space-y-4">
+              <div className="w-full overflow-hidden rounded-xl border-2 border-[#a77a38]/70 bg-black shadow-[0_12px_32px_rgba(60,20,24,0.35)]">
+                <video
+                  src={config.appreciationVideo}
+                  controls
+                  playsInline
+                  className="aspect-video w-full bg-black"
+                />
+              </div>
               {renderFinalActions()}
             </div>
           }
